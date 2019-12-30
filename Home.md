@@ -1,1 +1,3 @@
 Welcome to the Journey-to-the-East wiki!
+
+You are a foreigner coming from the other side of the world to find an escape. Trek across a Futuristic, yet Majikal world after a devastating war took place. Seeking for an answer about the death of his family and the loss of his home. You will meet Majik utilizing enemies and the corrupt group that controls this side of the world and will learn more as you explore the quirky (social) commentary that is Journey to the East.
